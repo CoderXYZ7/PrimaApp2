@@ -37,7 +37,7 @@ public class MainActivity extends AppCompatActivity {
             @Override
             public void onClick(View v) {
                 tv.setText("ciao");
-                Toast.makeText(getApplicationContext(), "toast ciao", Toast.LENGTH_LONG).show();
+                //Toast.makeText(getApplicationContext(), "toast ciao", Toast.LENGTH_LONG).show();
                 Snackbar snackbar = Snackbar.make(layout, "messaggio cnacellato", Snackbar.LENGTH_LONG).setAction("undo",
                         new View.OnClickListener() {
                             @Override
@@ -45,6 +45,7 @@ public class MainActivity extends AppCompatActivity {
                                 tv.setText("nope");
                             }
                         });
+                snackbar.show();
             }
         });
     }
